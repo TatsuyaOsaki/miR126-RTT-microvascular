@@ -1,8 +1,8 @@
 
 
-# Matlab and R code for Osaki et al. Molecular Psychiatry (2025)
+# Matlab and R code for Osaki et al. Molecular Psychiatry (2026)
 
-Repository for the code that was used to process and analyze data collected for " miR126-mediated alteration of vascular integrity in Rett syndrome", Osaki et al. Molecular Psychiatry (2025)
+Repository for the code that was used to process and analyze data collected for " miR126-mediated alteration of vascular integrity in Rett syndrome", Osaki et al. Molecular Psychiatry (2026)
 
 ---
 
